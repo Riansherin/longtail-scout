@@ -1,0 +1,489 @@
+{
+  "generated_at": "2026-12-14T02:52:18.592793+00:00",
+  "source": "CoinGecko API /coins/markets category=solana-ecosystem",
+  "solana_rpc": "https://api.mainnet-beta.solana.com getSlot + getMultipleAccounts",
+  "solana_slot_at_check": 481249177,
+  "universe": 500,
+  "top": [
+    {
+      "id": "meta-2-2",
+      "symbol": "META",
+      "name": "MetaDAO",
+      "price_usd": 1.96,
+      "market_cap": 44472895,
+      "volume_24h": 13869135,
+      "change_24h_pct": 7.30963,
+      "ath_change_pct": -81.91558,
+      "score": 100.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.31",
+        "healthy momentum 24h +7.3%",
+        "deep drawdown from ATH -82% (long-tail value zone)",
+        "true long-tail mcap $44,472,895",
+        "real volume $13,869,135/24h"
+      ],
+      "solana_mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "moonbirds",
+      "symbol": "BIRB",
+      "name": "Moonbirds",
+      "price_usd": 0.066233,
+      "market_cap": 18876271,
+      "volume_24h": 4451084,
+      "change_24h_pct": 10.28051,
+      "ath_change_pct": -86.11318,
+      "score": 100.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.24",
+        "healthy momentum 24h +10.3%",
+        "deep drawdown from ATH -86% (long-tail value zone)",
+        "true long-tail mcap $18,876,271",
+        "real volume $4,451,084/24h"
+      ],
+      "solana_mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "perle",
+      "symbol": "PRL",
+      "name": "Perle",
+      "price_usd": 0.057754,
+      "market_cap": 10107008,
+      "volume_24h": 1525942,
+      "change_24h_pct": 2.6515,
+      "ath_change_pct": -87.653,
+      "score": 100.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.15",
+        "healthy momentum 24h +2.7%",
+        "deep drawdown from ATH -88% (long-tail value zone)",
+        "true long-tail mcap $10,107,008",
+        "real volume $1,525,942/24h"
+      ],
+      "solana_mint": "PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "fluent-network",
+      "symbol": "BLEND",
+      "name": "Fluent",
+      "price_usd": 0.03701812,
+      "market_cap": 7403625,
+      "volume_24h": 2511915,
+      "change_24h_pct": 2.12931,
+      "ath_change_pct": -85.30594,
+      "score": 100.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.34",
+        "healthy momentum 24h +2.1%",
+        "deep drawdown from ATH -85% (long-tail value zone)",
+        "true long-tail mcap $7,403,625",
+        "real volume $2,511,915/24h"
+      ],
+      "solana_mint": "BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "buttcoin-7",
+      "symbol": "BUTTCOIN",
+      "name": "Buttcoin",
+      "price_usd": 0.00569983,
+      "market_cap": 5698306,
+      "volume_24h": 642278,
+      "change_24h_pct": 17.78475,
+      "ath_change_pct": -88.46455,
+      "score": 100.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.11",
+        "healthy momentum 24h +17.8%",
+        "deep drawdown from ATH -88% (long-tail value zone)",
+        "true long-tail mcap $5,698,306",
+        "real volume $642,278/24h"
+      ],
+      "solana_mint": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "baton-3",
+      "symbol": "BATON",
+      "name": "baton",
+      "price_usd": 0.00364411,
+      "market_cap": 3639323,
+      "volume_24h": 841313,
+      "change_24h_pct": 6.85965,
+      "ath_change_pct": -81.74243,
+      "score": 100.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.23",
+        "healthy momentum 24h +6.9%",
+        "deep drawdown from ATH -82% (long-tail value zone)",
+        "true long-tail mcap $3,639,323",
+        "real volume $841,313/24h"
+      ],
+      "solana_mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "ninja-squad",
+      "symbol": "NST",
+      "name": "Ninja Squad Token",
+      "price_usd": 0.938177,
+      "market_cap": 8078902,
+      "volume_24h": 767985,
+      "change_24h_pct": 7.43634,
+      "ath_change_pct": -88.9567,
+      "score": 88.0,
+      "reasons": [
+        "ok liquidity vol/mcap=0.10",
+        "healthy momentum 24h +7.4%",
+        "deep drawdown from ATH -89% (long-tail value zone)",
+        "true long-tail mcap $8,078,902",
+        "real volume $767,985/24h"
+      ],
+      "solana_mint": "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "1win-token",
+      "symbol": "1WIN",
+      "name": "1win Token",
+      "price_usd": 0.02585528,
+      "market_cap": 6903359,
+      "volume_24h": 249897,
+      "change_24h_pct": 4.17614,
+      "ath_change_pct": -58.19632,
+      "score": 88.0,
+      "reasons": [
+        "ok liquidity vol/mcap=0.04",
+        "healthy momentum 24h +4.2%",
+        "deep drawdown from ATH -58% (long-tail value zone)",
+        "true long-tail mcap $6,903,359",
+        "real volume $249,897/24h"
+      ],
+      "solana_mint": "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "coinbase-xstock",
+      "symbol": "COINX",
+      "name": "Coinbase xStock",
+      "price_usd": 100.11,
+      "market_cap": 11123363,
+      "volume_24h": 2795974,
+      "change_24h_pct": 0.03284,
+      "ath_change_pct": -77.46732,
+      "score": 87.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.25",
+        "flat 24h +0.0%",
+        "deep drawdown from ATH -77% (long-tail value zone)",
+        "true long-tail mcap $11,123,363",
+        "real volume $2,795,974/24h"
+      ],
+      "solana_mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "amazon-xstock",
+      "symbol": "AMZNX",
+      "name": "Amazon xStock",
+      "price_usd": 253.84,
+      "market_cap": 9791907,
+      "volume_24h": 1733864,
+      "change_24h_pct": 0.08406,
+      "ath_change_pct": -76.51119,
+      "score": 87.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.18",
+        "flat 24h +0.1%",
+        "deep drawdown from ATH -77% (long-tail value zone)",
+        "true long-tail mcap $9,791,907",
+        "real volume $1,733,864/24h"
+      ],
+      "solana_mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+      "solana_mint_verified": true,
+      "solana_check": "mint account live on Solana mainnet at slot 481249177"
+    },
+    {
+      "id": "robinhood-xstock",
+      "symbol": "HOODX",
+      "name": "Robinhood xStock",
+      "price_usd": 68.48,
+      "market_cap": 7794984,
+      "volume_24h": 1300873,
+      "change_24h_pct": -0.24193,
+      "ath_change_pct": -87.15463,
+      "score": 84.8,
+      "reasons": [
+        "strong liquidity vol/mcap=0.17",
+        "falling 24h -0.2%",
+        "deep drawdown from ATH -87% (long-tail value zone)",
+        "true long-tail mcap $7,794,984",
+        "real volume $1,300,873/24h"
+      ]
+    },
+    {
+      "id": "ishares-china-large-cap-etf-ondo-tokenized",
+      "symbol": "FXION",
+      "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+      "price_usd": 31.63,
+      "market_cap": 3795858,
+      "volume_24h": 10721874,
+      "change_24h_pct": -0.30517,
+      "ath_change_pct": -51.15558,
+      "score": 84.7,
+      "reasons": [
+        "strong liquidity vol/mcap=2.82",
+        "falling 24h -0.3%",
+        "deep drawdown from ATH -51% (long-tail value zone)",
+        "true long-tail mcap $3,795,858",
+        "real volume $10,721,874/24h"
+      ]
+    },
+    {
+      "id": "stepn",
+      "symbol": "GMT",
+      "name": "GMT",
+      "price_usd": 0.00442826,
+      "market_cap": 13778098,
+      "volume_24h": 7838754,
+      "change_24h_pct": 3.83326,
+      "ath_change_pct": -99.89219,
+      "score": 84.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.57",
+        "healthy momentum 24h +3.8%",
+        "near-dead vs ATH -100% (risk)",
+        "true long-tail mcap $13,778,098",
+        "real volume $7,838,754/24h"
+      ]
+    },
+    {
+      "id": "galatasaray-fan-token",
+      "symbol": "GAL",
+      "name": "Galatasaray Fan Token",
+      "price_usd": 1.006,
+      "market_cap": 9432155,
+      "volume_24h": 1485784,
+      "change_24h_pct": 4.5612,
+      "ath_change_pct": -97.00773,
+      "score": 84.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.16",
+        "healthy momentum 24h +4.6%",
+        "near-dead vs ATH -97% (risk)",
+        "true long-tail mcap $9,432,155",
+        "real volume $1,485,784/24h"
+      ]
+    },
+    {
+      "id": "ava-ai",
+      "symbol": "AVA",
+      "name": "Ava AI",
+      "price_usd": 0.007393,
+      "market_cap": 7387006,
+      "volume_24h": 2369807,
+      "change_24h_pct": 2.03233,
+      "ath_change_pct": -97.77184,
+      "score": 84.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.32",
+        "healthy momentum 24h +2.0%",
+        "near-dead vs ATH -98% (risk)",
+        "true long-tail mcap $7,387,006",
+        "real volume $2,369,807/24h"
+      ]
+    },
+    {
+      "id": "vine",
+      "symbol": "VINE",
+      "name": "Vine",
+      "price_usd": 0.0069626,
+      "market_cap": 6962286,
+      "volume_24h": 6928678,
+      "change_24h_pct": 2.90532,
+      "ath_change_pct": -98.51841,
+      "score": 84.0,
+      "reasons": [
+        "strong liquidity vol/mcap=1.00",
+        "healthy momentum 24h +2.9%",
+        "near-dead vs ATH -99% (risk)",
+        "true long-tail mcap $6,962,286",
+        "real volume $6,928,678/24h"
+      ]
+    },
+    {
+      "id": "aspecta",
+      "symbol": "ASP",
+      "name": "Aspecta",
+      "price_usd": 0.00729699,
+      "market_cap": 3545952,
+      "volume_24h": 547507,
+      "change_24h_pct": 2.37533,
+      "ath_change_pct": -98.74721,
+      "score": 84.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.15",
+        "healthy momentum 24h +2.4%",
+        "near-dead vs ATH -99% (risk)",
+        "true long-tail mcap $3,545,952",
+        "real volume $547,507/24h"
+      ]
+    },
+    {
+      "id": "bobo-coin-2",
+      "symbol": "BOBO",
+      "name": "Bobo",
+      "price_usd": 0.00345468,
+      "market_cap": 3454625,
+      "volume_24h": 398513,
+      "change_24h_pct": -1.40287,
+      "ath_change_pct": -85.50933,
+      "score": 83.6,
+      "reasons": [
+        "strong liquidity vol/mcap=0.12",
+        "falling 24h -1.4%",
+        "deep drawdown from ATH -86% (long-tail value zone)",
+        "true long-tail mcap $3,454,625",
+        "real volume $398,513/24h"
+      ]
+    },
+    {
+      "id": "fight-2",
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "price_usd": 0.03768616,
+      "market_cap": 77256627,
+      "volume_24h": 20109384,
+      "change_24h_pct": 19.76594,
+      "ath_change_pct": -2.78182,
+      "score": 83.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.26",
+        "healthy momentum 24h +19.8%",
+        "moderate drawdown -3%",
+        "mid-cap $77,256,627",
+        "real volume $20,109,384/24h"
+      ]
+    },
+    {
+      "id": "wormhole-bridged-hype",
+      "symbol": "HYPE",
+      "name": "Wormhole Bridged HYPE",
+      "price_usd": 61.21,
+      "market_cap": 52642751,
+      "volume_24h": 12790196,
+      "change_24h_pct": 2.0329,
+      "ath_change_pct": -37.51316,
+      "score": 83.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.24",
+        "healthy momentum 24h +2.0%",
+        "moderate drawdown -38%",
+        "mid-cap $52,642,751",
+        "real volume $12,790,196/24h"
+      ]
+    },
+    {
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "price_usd": 0.00247606,
+      "market_cap": 864812502,
+      "volume_24h": 42055830,
+      "change_24h_pct": 3.57813,
+      "ath_change_pct": -71.92379,
+      "score": 79.0,
+      "reasons": [
+        "ok liquidity vol/mcap=0.05",
+        "healthy momentum 24h +3.6%",
+        "deep drawdown from ATH -72% (long-tail value zone)",
+        "mid-cap $864,812,502",
+        "real volume $42,055,830/24h"
+      ]
+    },
+    {
+      "id": "jupusd",
+      "symbol": "JUPUSD",
+      "name": "JupUSD",
+      "price_usd": 0.999074,
+      "market_cap": 37847975,
+      "volume_24h": 8232662,
+      "change_24h_pct": 0.0004,
+      "ath_change_pct": -2.3808,
+      "score": 79.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.22",
+        "flat 24h +0.0%",
+        "moderate drawdown -2%",
+        "true long-tail mcap $37,847,975",
+        "real volume $8,232,662/24h"
+      ]
+    },
+    {
+      "id": "straitsx-xusd",
+      "symbol": "XUSD",
+      "name": "StraitsX XUSD",
+      "price_usd": 1.0,
+      "market_cap": 37185100,
+      "volume_24h": 3988424,
+      "change_24h_pct": 0.00251,
+      "ath_change_pct": -43.53362,
+      "score": 79.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.11",
+        "flat 24h +0.0%",
+        "moderate drawdown -44%",
+        "true long-tail mcap $37,185,100",
+        "real volume $3,988,424/24h"
+      ]
+    },
+    {
+      "id": "apple-xstock",
+      "symbol": "AAPLX",
+      "name": "Apple xStock",
+      "price_usd": 341.3,
+      "market_cap": 12256337,
+      "volume_24h": 4295118,
+      "change_24h_pct": 0.00391,
+      "ath_change_pct": -5.60155,
+      "score": 79.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.35",
+        "flat 24h +0.0%",
+        "moderate drawdown -6%",
+        "true long-tail mcap $12,256,337",
+        "real volume $4,295,118/24h"
+      ]
+    },
+    {
+      "id": "spdr-gold-shares-ondo-tokenized",
+      "symbol": "GLDON",
+      "name": "SPDR Gold Shares (Ondo Tokenized)",
+      "price_usd": 336.23,
+      "market_cap": 10782865,
+      "volume_24h": 1093540,
+      "change_24h_pct": 0.3914,
+      "ath_change_pct": -34.40246,
+      "score": 79.0,
+      "reasons": [
+        "strong liquidity vol/mcap=0.10",
+        "flat 24h +0.4%",
+        "moderate drawdown -34%",
+        "true long-tail mcap $10,782,865",
+        "real volume $1,093,540/24h"
+      ]
+    }
+  ]
+}
